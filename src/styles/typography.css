@@ -1,0 +1,51 @@
+.app-title-accent {
+  color: var(--color-primary-strong);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-text);
+}
+
+h1 {
+  font-size: var(--font-size-2xl);
+}
+
+h2 {
+  font-size: var(--font-size-xl);
+}
+
+p {
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+}
+
+.metric {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.metric-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.insights-message {
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  background-color: var(--color-surface-muted);
+}
+
+.insights-message--danger {
+  background-color: #fee2e2;
+  color: var(--color-danger);
+}
+
+.insights-message--success {
+  background-color: #dcfce7;
+  color: var(--color-success);
+}
+
+
